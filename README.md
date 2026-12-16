@@ -1,4 +1,4 @@
-# Anwesha Debta
+# Anweshaa Debta
 
 **AI/ML Engineering · Software Systems · Open Source**
 
