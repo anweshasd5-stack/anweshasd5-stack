@@ -16,7 +16,7 @@ I’m particularly interested in moving beyond model experimentation — buildin
 |---|---|
 | [PatchPilot AI](https://github.com/anweshasd5-stack/PatchPilot-AI) | Local-first vulnerability analysis and AI-assisted patch verification. |
 | [bolASHAA](https://github.com/anweshasd5-stack/bolASHAA) | Multilingual, voice-first and offline-first AI workflows for ASHA workers. |
-| [TokenSlim](https://github.com/anweshasd5-stack/tokenslim) | Exploring token-efficient coding agents and task execution. |
+| [TokenSlim-X] (https://github.com/anweshasd5-stack/TokenSlim-X) | Exploring token-efficient coding agents and task execution. |
 | [Label-Lenss](https://github.com/anweshasd5-stack/Label-Lenss) | Exploring application development with Kotlin. |
 
 ---
