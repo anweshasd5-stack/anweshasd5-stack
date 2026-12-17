@@ -9,16 +9,18 @@ I'm a Computer Science undergraduate at **upGrad School of Technology, Pune**, f
 I’m particularly interested in moving beyond model experimentation — building the surrounding systems, interfaces, workflows, and infrastructure that make AI genuinely useful.
 
 ---
-
 ### Current Engineering Work
 
 | Project | Engineering Focus |
 |---|---|
-| [PatchPilot AI](https://github.com/anweshasd5-stack/PatchPilot-AI) | Local-first vulnerability analysis and AI-assisted patch verification. |
-| [bolASHAA](https://github.com/anweshasd5-stack/bolASHAA) | Multilingual, voice-first and offline-first AI workflows for ASHA workers. |
-| [TokenSlim-X] (https://github.com/anweshasd5-stack/TokenSlim-X) | Exploring token-efficient coding agents and task execution. |
-| [Label-Lenss](https://github.com/anweshasd5-stack/Label-Lenss) | Exploring application development with Kotlin. |
+| [PatchPilot AI](https://github.com/anweshasd5-stack/PatchPilot-AI) | Local-first vulnerability detection and AI-assisted patch verification in Python. |
+| [bolASHAA](https://github.com/anweshasd5-stack/bolASHAA) | Multilingual, voice-first, offline-first AI field companion for ASHA workers (Marathi, Hindi, Odia, English). |
+| [TokenSlim-X](https://github.com/anweshasd5-stack/TokenSlim-X) | Token-efficient coding agents and optimized task execution workflows. |
+| [Label-Lenss](https://github.com/anweshasd5-stack/Label-Lenss) | Mobile-first Android application development with Kotlin. |
 
+---
+
+### Technical Interests
 ---
 
 ### Technical Interests
