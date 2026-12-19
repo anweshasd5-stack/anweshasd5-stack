@@ -1,0 +1,64 @@
+<p align="center">
+  <img src="./assets/profile-neon.svg" alt="Anweshaa Debta - GitHub terminal banner" width="100%" />
+</p>
+### `about.md`
+
+I'm **Anweshaa Debta**, a Computer Science undergraduate at **upGrad School of Technology, Pune**. I build software at the intersection of **artificial intelligence, systems engineering, and real-world problem solving**, moving beyond model experimentation to engineer the systems, interfaces, and workflows that make AI genuinely useful.
+
+- **Focus:** AI agents, multi-agent orchestration, security tooling, and offline-first systems
+- **Approach:** Investigate the problem → build a working implementation → test assumptions → refine
+
+---
+
+### `stack.json`
+
+```json
+{
+  "languages": ["Python", "C++", "JavaScript", "TypeScript", "Kotlin", "HTML"],
+  "frameworks_and_tools": ["React", "FastAPI", "Streamlit", "Git", "GitHub"],
+  "exploring": ["LLMs", "AI Agents", "Multi-Agent Systems", "Cybersecurity", "Robotics"]
+}
+```
+
+---
+
+### `projects/`
+
+| Project | Focus | Status |
+| :--- | :--- | :---: |
+| **[bolASHAA](https://github.com/anweshasd5-stack/bolASHAA)** | Multilingual, voice-first, offline-first AI field companion for ASHA workers (Marathi, Hindi, Odia, English). | `● LIVE` |
+| **[TokenSlim-X](https://github.com/anweshasd5-stack/TokenSlim-X)** | Local AI tool that fixes Python bugs using fewer tokens by reading only the files that matter. | `● LIVE` |
+| **[PatchPilot AI](https://github.com/anweshasd5-stack/Patch-PIlot-AI-2)** | Local-first vulnerability detection and AI-assisted patch verification in Python. | `● ACTIVE` |
+| **[Label-Lenss](https://github.com/anweshasd5-stack/Label-Lenss)** | Mobile-first Android application built with Kotlin. | `● LIVE` |
+
+---
+
+### `open-source.log`
+
+Merged contributions will be listed here as they land.
+
+| Repository | Contribution | PR |
+| :--- | :--- | :---: |
+| _coming soon_ | | |
+
+---
+
+### `$ ping anweshaa --connect`
+
+<p align="center">
+  <a href="https://github.com/anweshasd5-stack">
+    <img src="https://img.shields.io/badge/GitHub-anweshasd5--stack-0B132B?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=050811" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/anweshaa-r-debta-69892142a">
+    <img src="https://img.shields.io/badge/LinkedIn-Anweshaa_Debta-0B132B?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=050811" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:anwesha.sd5@gmail.com">
+    <img src="https://img.shields.io/badge/Email-anwesha.sd5%40gmail.com-0B132B?style=for-the-badge&logo=gmail&logoColor=60A5FA&labelColor=050811" alt="Email"/>
+  </a>
+</p>
+
+<p align="center">
+  <sub><i>Build. Experiment. Contribute. Repeat.</i></sub>
+</p>
+EOF
+python3 -c "import xml.dom.minidom as m; m.parse('assets/profile-neon.svg'); print('svg ok')"
