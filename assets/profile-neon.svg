@@ -1,0 +1,52 @@
+<!-- Header Banner (Live Typing Animation) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050811,50:0B1D3A,100:1E90FF&height=200&section=header&text=ANWESHAA%20DEBTA&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Agents%20%E2%80%A2%20Systems%20Engineering%20%E2%80%A2%20Open%20Source&descSize=18&descAlignY=62&descColor=93C5FD&animation=fadeIn" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/anweshasd5-stack">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+offline-first+AI+systems+%E2%9A%A1;Exploring+multi-agent+orchestration+%26+security+tooling;CS+Undergrad+%40+upGrad+School+of+Technology%2C+Pune;Turning+model+ideas+into+shipped+software" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/anweshasd5-stack"><img src="https://komarev.com/ghpvc/?username=anweshasd5-stack&style=for-the-badge&color=1E90FF&labelColor=050811&label=PROFILE+VIEWS" alt="Profile Views"/></a>
+  <a href="https://www.linkedin.com/in/anweshaa-r-debta-69892142a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B132B?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=050811" alt="LinkedIn"/></a>
+  <a href="mailto:anwesha.sd5@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-0B132B?style=for-the-badge&logo=gmail&logoColor=60A5FA&labelColor=050811" alt="Email"/></a>
+</p>
+
+---
+
+### `~/whoami`
+
+I'm **Anweshaa Debta**, a Computer Science undergrad at **upGrad School of Technology, Pune**. I build software at the intersection of **AI systems, agentic workflows, and security tooling**—moving past notebooks and toy demos to engineer reliable, real-world tools.
+
+- **Currently building:** [`bolASHAA`](https://github.com/anweshasd5-stack/bolASHAA) — multilingual, voice-first, offline-first AI field companion for ASHA workers
+- **Engineering focus:** AI Agents, Multi-Agent Orchestration, Local-First LLM Tooling, Cybersecurity
+- **Workflow:** `investigate → architect → ship → benchmark → refine`
+
+---
+
+### `~/featured-builds`
+
+| Project | What It Solves | Stack | Status |
+| :--- | :--- | :--- | :---: |
+| **[bolASHAA](https://github.com/anweshasd5-stack/bolASHAA)** | Multilingual (Marathi, Hindi, Odia, English), voice-first, offline-first AI companion for ASHA healthcare workers. | `AI / Voice / Offline` | `● LIVE` |
+| **[TokenSlim-X](https://github.com/anweshasd5-stack/TokenSlim-X)** | Local AI debugger that fixes Python bugs using fewer tokens by selectively reading only relevant files. | `Python / LLMs` | `● LIVE` |
+| **[PatchPilot AI](https://github.com/anweshasd5-stack/Patch-PIlot-AI-2)** | Local-first vulnerability detection and AI-assisted patch verification pipeline for Python codebases. | `Python / Security` | `● ACTIVE` |
+| **[Label-Lenss](https://github.com/anweshasd5-stack/Label-Lenss)** | Mobile-first Android application built for fast, on-device analysis and usability. | `Kotlin / Android` | `● LIVE` |
+
+---
+
+### `~/tech-stack`
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,cpp,js,ts,kotlin,html,react,fastapi,git,github&theme=dark" alt="Tech Stack Icons" />
+</p>
+
+```json
+{
+  "languages": ["Python", "C++", "JavaScript", "TypeScript", "Kotlin", "HTML"],
+  "frameworks_and_tools": ["React", "FastAPI", "Streamlit", "Git", "GitHub"],
+  "exploring": ["LLMs", "AI Agents", "Multi-Agent Systems", "Cybersecurity", "Robotics"]
+}
