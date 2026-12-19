@@ -1,80 +1,65 @@
-<div align="center">
-
-<!-- HERO TERMINAL BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0A192F,100:0EA5E9&height=210&section=header&text=ANWESHAA%20DEBTA&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=AI%20AGENTS%20%E2%9A%A1%20SYSTEMS%20ENGINEERING%20%E2%9A%A1%20OPEN%20SOURCE&descSize=16&descAlignY=63&descColor=7DD3FC&animation=fadeIn" width="100%" alt="Anweshaa Debta Banner"/>
-
-<!-- LIVE TYPING PROMPT -->
-<a href="https://github.com/anweshasd5-stack">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=anweshasd5-stack%40github%3A~%24+building+offline-first+AI+systems;CS+Undergrad+%40+upGrad+School+of+Technology%2C+Pune;Multi-agent+orchestration+%E2%80%A2+Security+tooling+%E2%80%A2+LLMs;Investigate+%E2%86%92+Architect+%E2%86%92+Ship+%E2%86%92+Refine" alt="Typing Terminal"/>
-</a>
-
-<br/><br/>
-
-<!-- ROW 1: PRIMARY ACTION BUTTONS (Like Shlok's top row) -->
-<p>
-  <a href="https://github.com/anweshasd5-stack/bolASHAA">
-    <img src="https://img.shields.io/badge/FLAGSHIP_BUILD-bolASHAA-0284C7?style=for-the-badge&logo=probot&logoColor=FFFFFF&labelColor=020617" alt="Flagship: bolASHAA"/>
-  </a>
-  <a href="https://github.com/anweshasd5-stack?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-16+_PUBLIC-0EA5E9?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=020617" alt="All Repositories"/>
-  </a>
-  <a href="https://www.linkedin.com/in/anweshaa-r-debta-69892142a">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-1E40AF?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=020617" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:anwesha.sd5@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-PING_ME-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=020617" alt="Email"/>
-  </a>
+<p align="center">
+  <img src="./assets/hero.svg" alt="Anweshaa Debta - AI/ML engineer. AI agents, security tooling and offline-first systems." width="100%" />
 </p>
 
-<!-- ROW 2: TECH STACK ICONS -->
-<p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,js,ts,kotlin,html,react,fastapi,git,github,vscode&theme=dark" alt="Tech Stack"/>
+<!--
+  OPTIONAL DEMO VIDEO (15-30s screen recording of bolASHAA or TokenSlim-X):
+  1. Open any issue/PR comment box on GitHub, drag your .mp4 into it, and copy the
+     https://github.com/user-attachments/assets/... link it generates (don't submit the comment).
+  2. Paste that link on its own line right here. GitHub renders it as an inline video player.
+-->
+
+<p align="center">
+  <a href="https://github.com/anweshasd5-stack/bolASHAA"><img src="https://img.shields.io/badge/FLAGSHIP-bolASHAA-0B132B?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=050811" alt="Flagship: bolASHAA"/></a>
+  <a href="https://github.com/anweshasd5-stack?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-16_PUBLIC-0B132B?style=for-the-badge&logo=github&logoColor=60A5FA&labelColor=050811" alt="All repositories"/></a>
+  <a href="https://www.linkedin.com/in/anweshaa-r-debta-69892142a"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0B132B?style=for-the-badge&logo=linkedin&logoColor=60A5FA&labelColor=050811" alt="LinkedIn"/></a>
+  <a href="mailto:anwesha.sd5@gmail.com"><img src="https://img.shields.io/badge/EMAIL-PING_ME-0B132B?style=for-the-badge&logo=gmail&logoColor=60A5FA&labelColor=050811" alt="Email"/></a>
 </p>
 
-<br/>
+---
 
-<!-- FEATURED PROJECT CARDS (AUTO-SYNCED FROM YOUR GITHUB REPOS) -->
-<p><b><code>~/featured-builds</code></b></p>
+### `about.md`
 
-<p>
-  <a href="https://github.com/anweshasd5-stack/bolASHAA">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=anweshasd5-stack&repo=bolASHAA&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&border_color=0EA5E9&border_radius=10" alt="bolASHAA"/>
-  </a>
-  <a href="https://github.com/anweshasd5-stack/TokenSlim-X">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=anweshasd5-stack&repo=TokenSlim-X&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&border_color=0EA5E9&border_radius=10" alt="TokenSlim-X"/>
-  </a>
-</p>
-<p>
-  <a href="https://github.com/anweshasd5-stack/Patch-PIlot-AI-2">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=anweshasd5-stack&repo=Patch-PIlot-AI-2&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&border_color=0EA5E9&border_radius=10" alt="PatchPilot AI"/>
-  </a>
-  <a href="https://github.com/anweshasd5-stack/Label-Lenss">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=anweshasd5-stack&repo=Label-Lenss&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&border_color=0EA5E9&border_radius=10" alt="Label-Lenss"/>
-  </a>
-</p>
+I'm **Anweshaa Debta**, a Computer Science undergraduate at **upGrad School of Technology, Pune**. I build software at the intersection of **artificial intelligence, systems engineering, and real-world problem solving**, moving beyond model experimentation to engineer the systems, interfaces, and workflows that make AI genuinely useful.
 
-<br/>
+- **Focus:** AI agents, multi-agent orchestration, security tooling, and offline-first systems
+- **Approach:** Investigate the problem → build a working implementation → test assumptions → refine
 
-<!-- LIVE SYSTEM TELEMETRY (STATS + LANGUAGES + STREAK + GRAPH) -->
-<p><b><code>~/system-telemetry</code></b></p>
+---
 
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anweshasd5-stack&show_icons=true&bg_color=020617&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0&border_color=0EA5E9&border_radius=10" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anweshasd5-stack&layout=compact&bg_color=020617&title_color=38BDF8&text_color=E2E8F0&border_color=0EA5E9&border_radius=10" alt="Top Languages"/>
-</p>
+### `~/featured-builds`
 
-<p>
-  <img src="https://streak-stats.demolab.com?user=anweshasd5-stack&background=020617&border=0EA5E9&stroke=0EA5E9&ring=38BDF8&fire=34D399&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=7DD3FC&dates=64748B&border_radius=10" alt="Contribution Streak"/>
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/anweshasd5-stack/bolASHAA"><img src="./assets/card-bolashaa.svg" alt="bolASHAA: voice-first AI for ASHA workers" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/anweshasd5-stack/TokenSlim-X"><img src="./assets/card-tokenslim-x.svg" alt="TokenSlim-X: AI agent that fixes Python bugs with 53.6% fewer tokens" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/anweshasd5-stack/Patch-PIlot-AI-2"><img src="./assets/card-patchpilot-ai.svg" alt="PatchPilot AI: vulnerability detection and patch verification" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/anweshasd5-stack/Label-Lenss"><img src="./assets/card-label-lenss.svg" alt="Label-Lenss: Kotlin Android application" width="100%"/></a></td>
+  </tr>
+</table>
+
+---
+
+### `~/stack`
+
+<p align="center">
+  <img src="./assets/stack.svg" alt="Tech stack: Python, C++, JavaScript, TypeScript, Kotlin, HTML, React, FastAPI, Streamlit, Git, GitHub" width="100%" />
 </p>
 
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anweshasd5-stack&bg_color=020617&color=7DD3FC&line=0EA5E9&point=38BDF8&area=true&area_color=0EA5E9&hide_border=false&border_color=0EA5E9&radius=10" width="97%" alt="Activity Graph"/>
-</p>
+---
 
-<br/>
+### `~/open-source.log`
 
-<!-- OPEN-SOURCE CONTRIBUTIONS LOG (Shlok-style compact inline log) -->
-<p>
-  <b><code>~/open-source.log</code></b><br/>
-  <sub><i>Merged upstream PRs will be pinned here as they land · currently targeting Python, FastAPI &amp; AI/security repos</i></sub>
+Merged upstream pull requests will be listed here as they land. Currently targeting Python, FastAPI, and AI/security tooling repositories.
+
+| Repository | Contribution | PR | Status |
+| :--- | :--- | :---: | :---: |
+| _first PRs in progress_ | | | `○ OPEN` |
+
+---
+
+<p align="center">
+  <sub><i>Build. Experiment. Contribute. Repeat.</i></sub>
 </p>
